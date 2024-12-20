@@ -1,3 +1,3 @@
 ```
-# pkg install linux python3 patch xz
+# pkg install linux python3 patch xz coreutils
 ```
